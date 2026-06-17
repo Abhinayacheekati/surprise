@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>23 Years of Love, Strength &amp; Family | Amma &amp; Nanna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Telugu + decorative fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Tammudu+2:wght@400;500;600;700;800&family=Tillana:wght@400;500;600;700&family=Hind+Guntur:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== FLOATING MAGIC LAYER (petals, lights, stars) ===================== -->
+  <div class="magic-layer" id="magicLayer" aria-hidden="true"></div>
+
+  <!-- ===================== SCROLL PROGRESS BAR ===================== -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-logo">🌾 Our Family</div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#hero">Home</a>
+      <a href="#parents">About Amma &amp; Nanna</a>
+      <a href="#story">Our Family Journey</a>
+      <a href="#gallery">Memories</a>
+      <a href="#wedding">Wedding Card</a>
+      <a href="#children">Their Blessings</a>
+      <a href="#reasons">23 Reasons</a>
+      <a href="#surprise">Surprise</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+  </header>
+
+  <!-- ===================== 1. HERO SECTION ===================== -->
+  <section class="hero" id="hero">
+    <!-- Village background scene (pure CSS art). To use a photo instead, set a background-image on .hero in style.css -->
+    <div class="village-scene" aria-hidden="true">
+      <div class="sky"></div>
+      <div class="sun"></div>
+      <div class="clouds"><span></span><span></span><span></span></div>
+      <div class="hills"></div>
+      <div class="fields"></div>
+      <div class="house">
+        <div class="house-roof"></div>
+        <div class="house-body"></div>
+        <div class="house-door"></div>
+      </div>
+      <div class="tree tree-left"><span class="trunk"></span><span class="leaves"></span></div>
+      <div class="tree tree-right"><span class="trunk"></span><span class="leaves"></span></div>
+
+      <!-- Coconut palm trees (cinematic village touch) -->
+      <div class="palm palm-1"><span class="palm-trunk"></span><span class="palm-fronds"></span></div>
+      <div class="palm palm-2"><span class="palm-trunk"></span><span class="palm-fronds"></span></div>
+
+      <div class="birds">
+        <span>꙳</span><span>꙳</span><span>꙳</span>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-kicker">Since June 18, 2003 · A Family Tribute</p>
+
+      <!-- BIG FAMILY PHOTO IN THE CENTER (REPLACE src with your family photo, e.g. images/family.jpg) -->
+      <div class="hero-frame">
+        <div class="hero-frame-glow"></div>
+        <img src="Famliy%20pic.jpeg" alt="Amma, Nanna and family" />
+      </div>
+
+      <h1 class="hero-title">23 Years of Love, Strength &amp; Family</h1>
+      <p class="hero-subtitle">From June 18, 2003 to today, Amma and Nanna built a beautiful life with love, struggle, sacrifice, and blessings.</p>
+
+      <!-- Telugu emotional message under hero -->
+      <p class="hero-emotion">అమ్మా నాన్నా… మీరు మాకు కష్టం అంటే తెలియకుండా పెంచారు. మీ కష్టాలు మాపై పడకుండా చూసుకున్నారు. మీ ప్రేమ, మీ త్యాగం, మీ ఆశీర్వాదమే మా జీవితానికి బలం.</p>
+
+      <div class="hero-counter" id="heroCounter" aria-label="Years together">
+        <div class="counter-box"><span class="count-num" id="countYears">23</span><span class="count-label">Years</span></div>
+        <div class="counter-box"><span class="count-num" id="countDays">0</span><span class="count-label">Days Together</span></div>
+        <div class="counter-box"><span class="count-num" id="countMemories">∞</span><span class="count-label">Memories</span></div>
+      </div>
+      <button class="btn-magic" id="openStoryBtn">Our Family Journey 💛</button>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll Down</span>
+      <div class="scroll-mouse"><span></span></div>
+    </div>
+  </section>
+
+  <!-- ===================== OUR FAMILY JOURNEY (story) ===================== -->
+  <section class="story reveal" id="story">
+    <div class="section-head">
+      <span class="section-ornament">✦ ✦ ✦</span>
+      <h2 class="section-title">Our Family Journey</h2>
+      <p class="section-sub">A sacred journey of love, hard work and faith</p>
+    </div>
+
+    <!-- Telugu story (edit freely). Uses Amma / Nanna instead of full names. -->
+    <div class="story-narrative">
+      <p class="story-lead">“2003 జూన్ 18న పెద్దల ఆశీర్వాదాలతో ప్రారంభమైన ఈ ప్రయాణం, ప్రేమతో, కష్టంతో, నమ్మకంతో ముందుకు సాగింది.”</p>
+
+      <p><span class="drop-cap">రా</span>మచంద్రరావు బంజారా నుంచి కాకర్లపల్లి వరకు, ప్రతి అడుగులో కుటుంబం కోసం చేసిన త్యాగం ఉంది. అమ్మా నాన్న తమ కలలను పక్కన పెట్టి, పిల్లల భవిష్యత్తును ముందుకు పెట్టారు.</p>
+
+      <p>పెద్దల ఆశీర్వాదాలతో జరిగిన సంప్రదాయ వివాహంతో రెండు కుటుంబాలు ఒక్కటయ్యాయి. పెళ్లి తర్వాతి తొలి రోజులు పల్లెటూరి అందంతో, కొత్త కలలతో నిండి ఉన్నాయి. తెల్లవారుజామున కోడికూతతో మొదలయ్యే రోజులు — పొలం పనులు, పశువుల సంరక్షణ, పాల వ్యాపారం — అలసట తెలియని శ్రమ.</p>
+
+      <p>నాన్న ఎండలోనూ వానలోనూ పొలంలో చెమటోడ్చారు, ఇంటింటికీ పాలు అందించారు. అమ్మ ఇంటిని ఒక దేవాలయంగా మార్చింది — ఇంటి పని, పిల్లల ఆలనాపాలన, పశువుల పని, అందరి బాగోగులు అన్నీ ఒక్క చేత్తో మోసింది.</p>
+
+      <p>డబ్బు లేని రోజులు ఎన్నో. ఆర్థిక కష్టాలు, నిద్రలేని రాత్రులు. కానీ — <strong class="hl">పిల్లలకు కష్టం అంటే తెలియకుండా పెంచారు.</strong> <strong class="hl">తమ కష్టాలను పిల్లల మీద పడనివ్వలేదు.</strong></p>
+
+      <p class="story-close"><strong class="hl">తమ కలలను పక్కన పెట్టి పిల్లల కలలను నెరవేర్చారు.</strong> ఇది కేవలం 23 సంవత్సరాల పెళ్లి కాదు — శూన్యం నుండి ప్రేమతో ఒక కుటుంబాన్ని కట్టిన అపురూప గాథ. 💛</p>
+    </div>
+
+    <h3 class="story-grid-title">Milestones In Their Journey</h3>
+    <div class="story-grid">
+      <article class="story-card">
+        <div class="story-icon">💍</div>
+        <h3>A Sacred Beginning</h3>
+        <p>జూన్ 18, 2003న పెద్దల ఆశీర్వాదాలతో అమ్మా నాన్న ఒక్కటయ్యారు. అది కేవలం పెళ్లి కాదు — రెండు ఆత్మల జీవిత ప్రయాణం.</p>
+      </article>
+
+      <article class="story-card">
+        <div class="story-icon">🌅</div>
+        <h3>A Journey of Love</h3>
+        <p>సూర్యోదయంలా వారి ప్రేమ ప్రతి రోజూ కొత్తగా వెలిగింది. చిన్న ఆనందాలలో, పెద్ద బాధ్యతలలో — ఒకరికొకరు తోడుగా నిలిచారు.</p>
+      </article>
+
+      <article class="story-card">
+        <div class="story-icon">🌾</div>
+        <h3>Farming &amp; Dairy Life</h3>
+        <p>ఎండనకా వాననకా — పొలంలో, పాల వ్యాపారంలో రాత్రింబవళ్లు కష్టపడ్డారు. ఆ చెమటతోనే మా ఇంటిని, మా భవిష్యత్తును కట్టారు.</p>
+      </article>
+
+      <article class="story-card">
+        <div class="story-icon">🤍</div>
+        <h3>Silent Sacrifices</h3>
+        <p>తమ కోరికలను పక్కన పెట్టి, పిల్లల కలల కోసం జీవించారు. తమ ఆకలిని దాచుకుని మాకు పెట్టారు. వారి త్యాగం మాకు తీర్చలేని ఋణం.</p>
+      </article>
+
+      <article class="story-card">
+        <div class="story-icon">🛡️</div>
+        <h3>Strength In Hard Times</h3>
+        <p>జీవితంలో ఎన్ని తుఫానులు వచ్చినా, ఒకరి చేయి ఒకరు వదలలేదు. కన్నీళ్లను దాచుకుని, మా ముందు ధైర్యంగా నిలబడ్డారు.</p>
+      </article>
+
+      <article class="story-card">
+        <div class="story-icon">🏡</div>
+        <h3>A Dream For The Family</h3>
+        <p>“మా పిల్లలు బాగుండాలి, తల ఎత్తుకుని బ్రతకాలి” — ఇదే వారి ఒకే ఒక కల. ఆ కల కోసమే ప్రతి క్షణం శ్రమించారు.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT AMMA & NANNA (cards) ===================== -->
+  <section class="parents reveal" id="parents">
+    <div class="section-head">
+      <span class="section-ornament">✦ ✦ ✦</span>
+      <h2 class="section-title">About Amma &amp; Nanna</h2>
+      <p class="section-sub">The two hearts that built our home</p>
+    </div>
+
+    <div class="parent-cards">
+      <!-- AMMA CARD (full name shown once here, in the About section) -->
+      <div class="parent-card amma" data-modal="ammaModal" tabindex="0" role="button" aria-label="About Amma">
+        <!-- REPLACE IMAGE: change src below to Amma's photo (e.g. images/amma.jpg) -->
+        <div class="parent-photo">
+          <img src="Amma%20pic.jpeg" alt="Amma" />
+        </div>
+        <h3>Amma</h3>
+        <p class="parent-tag">Varalakshmi · The light of our home 🌸</p>
+        <button class="btn-card" type="button">About Amma</button>
+      </div>
+
+      <!-- NANNA CARD (full name shown once here, in the About section) -->
+      <div class="parent-card daddy" data-modal="daddyModal" tabindex="0" role="button" aria-label="About Nanna">
+        <!-- REPLACE IMAGE: change src below to Nanna's photo (e.g. images/nanna.jpg) -->
+        <div class="parent-photo">
+          <img src="daddy%20pic.jpeg" alt="Nanna" />
+        </div>
+        <h3>Nanna</h3>
+        <p class="parent-tag">Bhaskar Rao · The strength of our family 🌳</p>
+        <button class="btn-card" type="button">About Nanna</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- AMMA MODAL -->
+  <div class="modal-overlay" id="ammaModal" aria-hidden="true">
+    <div class="modal amma-modal" role="dialog" aria-modal="true" aria-labelledby="ammaModalTitle">
+      <button class="modal-close" data-close aria-label="Close">✕</button>
+      <div class="modal-photo">
+        <!-- REPLACE IMAGE: Amma's photo -->
+        <img src="Amma%20pic.jpeg" alt="Amma" />
+      </div>
+      <h3 id="ammaModalTitle">About Amma 🌸</h3>
+      <p class="modal-intro">అమ్మ ప్రేమ మాటల్లో చెప్పలేనిది. తన బాధలను దాచుకొని, పిల్లల ముఖాల్లో నవ్వు చూడాలని కోరుకుంది. ప్రేమ, ఓర్పు, గౌరవం, మనుషుల్ని చూసుకునే మనసు — ఇవన్నీ మాకు అమ్మ నేర్పింది.</p>
+      <div class="modal-body">
+        <p>💗 <strong>అమ్మ ప్రేమ:</strong> అమ్మా, నీ ప్రేమకు హద్దులు లేవు. మేము నవ్వితే నువ్వు పండుగ చేసుకున్నావు, మేము బాధపడితే నువ్వే ఎక్కువ ఏడ్చావు. <em>ప్రేమ అంటే ఏమిటో మాకు నేర్పింది అమ్మ. గౌరవం అంటే ఏమిటో మాకు నేర్పింది అమ్మ.</em></p>
+        <p>🤍 <strong>అమ్మ త్యాగం:</strong> నీ కోరికలను, నీ సంతోషాలను మా కోసం వదులుకున్నావు. నీ కొత్త చీర కంటే మా చిరునవ్వే నీకు ముఖ్యమైంది. నీ కంచంలోది మా కంచంలో పెట్టి, ఆకలిని దాచుకున్నావు.</p>
+        <p>🕊️ <strong>అమ్మ సహనం:</strong> ఎన్ని కష్టాలు వచ్చినా చిరునవ్వుతో భరించావు. ఒక్కసారి కూడా ఫిర్యాదు చేయలేదు. నీ సహనమే మా కుటుంబాన్ని నిలబెట్టింది.</p>
+        <p>🌾 <strong>అమ్మ కష్టాలు:</strong> తెల్లవారకముందే లేచి, ఇంటి పని, పశువుల పని, వంట, పిల్లల ఆలనాపాలన — అన్నీ ఒక్క చేత్తో మోశావు. <em>అందరూ నిద్రపోయిన తర్వాత కూడా కుటుంబం కోసం ఆలోచించింది అమ్మ.</em></p>
+        <p>😢 <strong>అమ్మ కన్నీళ్లు:</strong> ఎన్నో రాత్రులు ఒంటరిగా కన్నీళ్లు పెట్టుకున్నావు. <em>తన బాధలను దాచుకొని పిల్లల ముఖాల్లో నవ్వులు చూడాలని కోరుకుంది అమ్మ.</em> నీ లోపలి బాధ మాకు ఇప్పుడు అర్థమవుతోంది.</p>
+        <p>🌟 <strong>అమ్మ ఆశలు:</strong> "నా పిల్లలు బాగుండాలి, పెద్ద చదువు చదవాలి, తల ఎత్తుకుని బ్రతకాలి" — ఇదే నీ ఆశ. నీ ఆశలే మా జీవితానికి దారి చూపాయి.</p>
+        <p>😊 <strong>అమ్మ నవ్వు:</strong> నీ నవ్వే మా ఇంటి వెలుగు. ఎంత అలసిపోయినా, నీ చిరునవ్వు చూస్తే మా బాధలన్నీ మాయమయ్యేవి. ఆ నవ్వు ఎప్పటికీ చెదరకుండా ఉండాలి, అమ్మా.</p>
+        <p class="modal-gratitude">అమ్మా, నీ ఋణం మేము ఎప్పటికీ తీర్చుకోలేం. నీ ప్రతి త్యాగానికి, నీ ప్రతి కన్నీటి చుక్కకు మేము ఎప్పటికీ కృతజ్ఞులం. నువ్వే మా దేవత. 🙏💛</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- NANNA MODAL -->
+  <div class="modal-overlay" id="daddyModal" aria-hidden="true">
+    <div class="modal daddy-modal" role="dialog" aria-modal="true" aria-labelledby="daddyModalTitle">
+      <button class="modal-close" data-close aria-label="Close">✕</button>
+      <div class="modal-photo">
+        <!-- REPLACE IMAGE: Nanna's photo -->
+        <img src="daddy%20pic.jpeg" alt="Nanna" />
+      </div>
+      <h3 id="daddyModalTitle">About Nanna 🌳</h3>
+      <p class="modal-intro">నాన్న తన జీవితాన్ని కుటుంబం కోసం అంకితం చేశారు. పొలం, పాల వ్యాపారం, బాధ్యతలు — ఇవన్నీ మోస్తూ కూడా పిల్లలకు కష్టం తెలియకుండా పెంచారు. ఎవరికైనా సహాయం చేసి, ఎప్పుడూ ప్రతిఫలం ఆశించని మనసు నాన్నది.</p>
+      <div class="modal-body">
+        <p>🛡️ <strong>నాన్న బాధ్యత:</strong> కుటుంబ బాధ్యత మొత్తం నీ భుజాలపై మోశావు. రైతుగా, పాల వ్యాపారిగా — ఏ రోజూ వెనకడుగు వేయలేదు. నీ బాధ్యతే మాకు భద్రత.</p>
+        <p>🌾 <strong>నాన్న కష్టం:</strong> <em>ఎండలోనూ వానలోనూ పొలంలో కష్టపడ్డాడు.</em> తెల్లవారకముందే లేచి పశువుల దగ్గర నిలబడ్డావు, ఇంటింటికీ పాలు అందించావు. నీ చెమటతో మా కలలను నిజం చేశావు.</p>
+        <p>💚 <strong>నాన్న ప్రేమ:</strong> నీ ప్రేమ మాటల్లో కాదు, చేతల్లో ఉంది. <em>తన అలసటను ఇంటి గుమ్మం దగ్గరే వదిలేసి పిల్లల కోసం నవ్వాడు.</em> ఎంత అలసిపోయినా మా ముఖం చూడగానే నీ నవ్వు తిరిగి వచ్చేది.</p>
+        <p>🤲 <strong>నాన్న రక్షణ:</strong> ఒక గోడలా మా చుట్టూ నిలబడ్డావు. ఏ కష్టమూ మాకు తాకకుండా నువ్వే అడ్డుగా నిలిచావు. నీ నీడలో మేము ఎప్పుడూ సురక్షితం.</p>
+        <p>🤍 <strong>నాన్న త్యాగం:</strong> <em>అందరికీ సహాయం చేశాడు కానీ ఎప్పుడూ ప్రతిఫలం ఆశించలేదు.</em> నీ కోరికలను పక్కన పెట్టి, మా అవసరాలను ముందు పెట్టావు. నీ త్యాగం లెక్కకు అందనిది.</p>
+        <p>🌟 <strong>నాన్న కలలు:</strong> "నా పిల్లలు నాకంటే గొప్పగా బ్రతకాలి, పెద్ద చదువులు చదవాలి" — ఇదే నీ కల. ఆ కల కోసమే నీ జీవితమంతా అంకితం చేశావు.</p>
+        <p class="modal-gratitude">నాన్నా, నీ ప్రతి త్యాగం, నీ ప్రతి శ్రమ మాకు తెలుసు. నీ లాంటి తండ్రి దొరకడం మా అదృష్టం. నీకు మా హృదయపూర్వక గౌరవం, కృతజ్ఞత. 🙏💚</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== MEMORIES (gallery hanging on ropes) ===================== -->
+  <section class="gallery reveal" id="gallery">
+    <div class="section-head">
+      <span class="section-ornament">✦ ✦ ✦</span>
+      <h2 class="section-title">Memories</h2>
+      <p class="section-sub">Our golden moments — tap a photo to enlarge</p>
+    </div>
+
+    <div class="gallery-rope">
+      <figure class="photo-hang" data-full="Fam.jpeg" data-caption="మన జీవితంలో మరిచిపోలేని రోజు">
+        <span class="peg"></span>
+        <img src="Fam.jpeg" alt="Family memory" loading="lazy" />
+        <figcaption>మన జీవితంలో మరిచిపోలేని రోజు</figcaption>
+      </figure>
+      <figure class="photo-hang" data-full="Famliy%20pic.jpeg" data-caption="కుటుంబం అంటే ఇదే">
+        <span class="peg"></span>
+        <img src="Famliy%20pic.jpeg" alt="Family memory" loading="lazy" />
+        <figcaption>కుటుంబం అంటే ఇదే</figcaption>
+      </figure>
+      <figure class="photo-hang" data-full="Amma%20Nanna.jpeg" data-caption="ఒక చిరునవ్వులో వేల జ్ఞాపకాలు">
+        <span class="peg"></span>
+        <img src="Amma%20Nanna.jpeg" alt="Amma and Nanna" loading="lazy" />
+        <figcaption>ఒక చిరునవ్వులో వేల జ్ఞాపకాలు</figcaption>
+      </figure>
+      <figure class="photo-hang" data-full="Amma%20pic.jpeg" data-caption="అమ్మ చేతి ప్రేమ">
+        <span class="peg"></span>
+        <img src="Amma%20pic.jpeg" alt="Amma" loading="lazy" />
+        <figcaption>అమ్మ చేతి ప్రేమ</figcaption>
+      </figure>
+      <figure class="photo-hang" data-full="daddy%20pic.jpeg" data-caption="నాన్న భుజాలపై మా ప్రపంచం">
+        <span class="peg"></span>
+        <img src="daddy%20pic.jpeg" alt="Nanna" loading="lazy" />
+        <figcaption>నాన్న భుజాలపై మా ప్రపంచం</figcaption>
+      </figure>
+      <figure class="photo-hang" data-full="amma%20nanna%20ammulu.jpeg" data-caption="మా కుటుంబపు బంగారు రోజులు">
+        <span class="peg"></span>
+        <img src="amma%20nanna%20ammulu.jpeg" alt="Amma Nanna Ammulu" loading="lazy" />
+        <figcaption>మా కుటుంబపు బంగారు రోజులు</figcaption>
+      </figure>
+      <figure class="photo-hang" data-full="amma%20nanna%20kowshi.jpeg" data-caption="కృష్ణ కౌశిక్‌తో చిరునవ్వులు">
+        <span class="peg"></span>
+        <img src="amma%20nanna%20kowshi.jpeg" alt="Amma Nanna with Kowshik" loading="lazy" />
+        <figcaption>కృష్ణ కౌశిక్‌తో చిరునవ్వులు</figcaption>
+      </figure>
+      <figure class="photo-hang" data-full="amma%20nanna%20kowshi%20birthday.jpeg" data-caption="పండుగ రోజుల సంతోషం">
+        <span class="peg"></span>
+        <img src="amma%20nanna%20kowshi%20birthday.jpeg" alt="Kowshik birthday with Amma Nanna" loading="lazy" />
+        <figcaption>పండుగ రోజుల సంతోషం</figcaption>
+      </figure>
+      <figure class="photo-hang" data-full="ammu%20bday.jpeg" data-caption="అభినయ సంతోష క్షణం">
+        <span class="peg"></span>
+        <img src="ammu%20bday.jpeg" alt="Abhinaya birthday" loading="lazy" />
+        <figcaption>అభినయ సంతోష క్షణం</figcaption>
+      </figure>
+      <figure class="photo-hang" data-full="kowshi%20bday.jpeg" data-caption="కౌశిక్ జన్మదిన ఆనందం">
+        <span class="peg"></span>
+        <img src="kowshi%20bday.jpeg" alt="Kowshik birthday" loading="lazy" />
+        <figcaption>కౌశిక్ జన్మదిన ఆనందం</figcaption>
+      </figure>
+      <figure class="photo-hang" data-full="amma%20nanna%20%40krishnaamma.jpeg" data-caption="కలిసి నడిచిన ప్రతి అడుగు">
+        <span class="peg"></span>
+        <img src="amma%20nanna%20%40krishnaamma.jpeg" alt="Family at Krishna Amma" loading="lazy" />
+        <figcaption>కలిసి నడిచిన ప్రతి అడుగు</figcaption>
+      </figure>
+      <figure class="photo-hang" data-full="amma%20nanna%20%40yadhadhri.jpeg" data-caption="యాదాద్రి తీర్థయాత్ర జ్ఞాపకం">
+        <span class="peg"></span>
+        <img src="amma%20nanna%20%40yadhadhri.jpeg" alt="Family at Yadadri" loading="lazy" />
+        <figcaption>యాదాద్రి తీర్థయాత్ర జ్ఞాపకం</figcaption>
+      </figure>
+      <figure class="photo-hang" data-full="inti%20shankusthapana.jpeg" data-caption="ప్రేమతో నిండిన మన ఇల్లు">
+        <span class="peg"></span>
+        <img src="inti%20shankusthapana.jpeg" alt="House warming ceremony" loading="lazy" />
+        <figcaption>ప్రేమతో నిండిన మన ఇల్లు</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FULLSCREEN LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+    <img id="lightboxImg" src="" alt="Memory" />
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <!-- ===================== WEDDING CARD ===================== -->
+  <section class="wedding-section reveal" id="wedding">
+    <div class="section-head">
+      <span class="section-ornament">✦ ✦ ✦</span>
+      <h2 class="section-title">Our Wedding Day</h2>
+      <p class="section-sub">The sacred card that began Amma &amp; Nanna's journey — June 18, 2003</p>
+    </div>
+
+    <div class="wedding-card-wrap">
+      <div class="wc-outer-frame">
+        <div class="wc-mid-frame">
+          <article class="wedding-card" aria-label="Telugu wedding invitation card">
+            <div class="wc-side wc-side-left" aria-hidden="true"></div>
+            <div class="wc-side wc-side-right" aria-hidden="true"></div>
+            <div class="wc-arch" aria-hidden="true"></div>
+            <div class="wc-corner-deco wc-c1"></div>
+            <div class="wc-corner-deco wc-c2"></div>
+            <div class="wc-corner-deco wc-c3"></div>
+            <div class="wc-corner-deco wc-c4"></div>
+            <div class="wc-inner-border" aria-hidden="true"></div>
+            <div class="wc-bg-photo" aria-hidden="true"></div>
+
+        <div class="wc-top-ornament">
+              <div class="wc-diya-row"><span>🪔</span><span>🪔</span><span>🪔</span></div>
+              <p class="wc-om">॥ &#x0C03;&#x0C02; &#x0C36;&#x0C4D;&#x0C30;&#x0C40; &#x0C17;&#x0C23;&#x0C2A;&#x0C24;&#x0C2F;&#x0C47; &#x0C28;&#x0C2E;&#x0C03; ॥</p>
+              <div class="wc-motif-row">
+                <span class="wc-motif">✿</span>
+                <span class="wc-motif wc-motif-gold">❋</span>
+                <span class="wc-motif">✿</span>
+              </div>
+              <p class="wc-heading">&#x0C36;&#x0C41;&#x0C2D; &#x0C35;&#x0C3F;&#x0C35;&#x0C3E;&#x0C39; &#x0C06;&#x0C39;&#x0C4D;&#x0C35;&#x0C3E;&#x0C28; &#x0C2A;&#x0C24;&#x0C4D;&#x0C30;&#x0C3F;&#x0C15;</p>
+              <p class="wc-subheading">&#x0C2A;&#x0C3E;&#x0C30;&#x0C02;&#x0C2A;&#x0C30;&#x0C4D;&#x0C2F; &#x0C06;&#x0C36;&#x0C40;&#x0C30;&#x0C4D;&#x0C35;&#x0C3E;&#x0C26;&#x0C3E;&#x0C32;&#x0C24;&#x0C4B; · June 18, 2003</p>
+            </div>
+
+            <div class="wc-divider"><span>✦ ❋ ✦</span></div>
+
+            <div class="wc-party wc-bride">
+              <div class="wc-name-plate">
+                <p class="wc-label">&#x0C35;&#x0C27;&#x0C41;&#x0C35;&#x0C41; &#x0C35;&#x0C48;&#x0C2A;&#x0C41;</p>
+                <p class="wc-parents">&#x0C36;&#x0C4D;&#x0C30;&#x0C40;&#x0C2E;&#x0C24;&#x0C3F; <strong>&#x0C15;&#x0C4A;&#x0C2E;&#x0C1F;&#x0C3F; &#x0C38;&#x0C24;&#x0C4D;&#x0C2F;&#x0C35;&#x0C24;&#x0C3F;</strong> &amp; &#x0C36;&#x0C4D;&#x0C30;&#x0C40; <strong>&#x0C2E;&#x0C41;&#x0C24;&#x0C4D;&#x0C24;&#x0C2F;&#x0C4D;&#x0C2F;</strong> &#x0C17;&#x0C3E;&#x0C30;&#x0C3F;</p>
+                <p class="wc-relation">&#x0C15;&#x0C41;&#x0C2E;&#x0C3E;&#x0C30;&#x0C4D;&#x0C24;&#x0C46;</p>
+                <h3 class="wc-name bride-name" lang="te">వరలక్ష్మి</h3>
+              </div>
+            </div>
+
+            <div class="wc-union">
+              <span class="wc-garland-chain">🌼 ⟡ 🌼</span>
+              <div class="wc-union-center">
+                <span class="wc-mangalam">☀</span>
+                <p class="wc-union-text">&#x0C24;&#x0C4B;</p>
+              </div>
+              <span class="wc-garland-chain">🌼 ⟡ 🌼</span>
+            </div>
+
+            <div class="wc-party wc-groom">
+              <div class="wc-name-plate">
+                <p class="wc-label">&#x0C35;&#x0C30;&#x0C41;&#x0C21;&#x0C41; &#x0C35;&#x0C48;&#x0C2A;&#x0C41;</p>
+                <p class="wc-parents">&#x0C36;&#x0C4D;&#x0C30;&#x0C40;&#x0C2E;&#x0C24;&#x0C3F; <strong>&#x0C1A;&#x0C40;&#x0C15;&#x0C1F;&#x0C3F; &#x0C38;&#x0C35;&#x0C3F;&#x0C24;&#x0C4D;&#x0C30;&#x0C2E;&#x0C4D;&#x0C2E;</strong> &amp; &#x0C36;&#x0C4D;&#x0C30;&#x0C40; <strong>&#x0C17;&#x0C4B;&#x0C2A;&#x0C3F;&#x0C2F;&#x0C4D;&#x0C2F;</strong> &#x0C17;&#x0C3E;&#x0C30;&#x0C3F;</p>
+                <p class="wc-relation">&#x0C15;&#x0C41;&#x0C2E;&#x0C3E;&#x0C30;&#x0C41;&#x0C21;&#x0C41;</p>
+                <h3 class="wc-name groom-name">&#x0C2D;&#x0C3E;&#x0C38;&#x0C4D;&#x0C15;&#x0C30; &#x0C30;&#x0C3E;&#x0C35;&#x0C41;</h3>
+              </div>
+            </div>
+
+            <div class="wc-divider gold"><span>✦ ✦ ✦</span></div>
+
+            <div class="wc-date-block">
+              <p class="wc-date-label">&#x0C35;&#x0C3F;&#x0C35;&#x0C3E;&#x0C39; &#x0C2E;&#x0C41;&#x0C39;&#x0C42;&#x0C30;&#x0C4D;&#x0C24; &#x0C26;&#x0C3F;&#x0C28;&#x0C02;</p>
+              <p class="wc-date-main">18 June 2003</p>
+              <p class="wc-date-tel">&#x0C1C;&#x0C42;&#x0C28;&#x0C4D; 18, 2003</p>
+              <p class="wc-date-note">&#x0C08; &#x0C2A;&#x0C35;&#x0C3F;&#x0C24;&#x0C4D;&#x0C30; &#x0C26;&#x0C3F;&#x0C28;&#x0C02;&#x0C47; Amma &amp; Nanna &#x0C1C;&#x0C40;&#x0C35;&#x0C3F;&#x0C24; &#x0C2A;&#x0C4D;&#x0C30;&#x0C2F;&#x0C3E;&#x0C23;&#x0C02;&#x0C15;&#x0C41; &#x0C2A;&#x0C4D;&#x0C30;&#x0C3E;&#x0C30;&#x0C02;&#x0C2D;&#x0C02;.</p>
+            </div>
+
+            <div class="wc-footer">
+              <div class="wc-footer-ornament">✿ ❋ ✿ ❋ ✿</div>
+              <p>23 &#x0C38;&#x0C02;&#x0C35;&#x0C24;&#x0C4D;&#x0C38;&#x0C30;&#x0C3E;&#x0C32; &#x0C2A;&#x0C4D;&#x0C30;&#x0C47;&#x0C2E; · 23 Years of Love</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== THEIR BLESSINGS (children) ===================== -->
+  <section class="children reveal" id="children">
+    <div class="section-head">
+      <span class="section-ornament">✦ ✦ ✦</span>
+      <h2 class="section-title">Their Blessings</h2>
+      <p class="section-sub">The children shaped by their love and sacrifice</p>
+    </div>
+
+    <div class="children-cards">
+      <div class="child-card">
+        <!-- REPLACE IMAGE: Abhinaya's photo -->
+        <div class="child-photo">
+          <img src="ammu%20bday.jpeg" alt="Abhinaya" />
+        </div>
+        <h3>Abhinaya</h3>
+        <p class="child-role">Daughter 🌟</p>
+        <p class="child-edu">Completed B.Tech in AI &amp; ML</p>
+      </div>
+
+      <div class="child-card">
+        <!-- REPLACE IMAGE: Krishna Kowshik's photo -->
+        <div class="child-photo">
+          <img src="kowshi%20bday.jpeg" alt="Krishna Kowshik" />
+        </div>
+        <h3>Krishna Kowshik</h3>
+        <p class="child-role">Son 🌟</p>
+        <p class="child-edu">B.Tech First Year</p>
+      </div>
+    </div>
+
+    <p class="children-note">
+      మేము ఈ రోజు ఎక్కడ ఉన్నామో, అది అమ్మా నాన్న ఆశీర్వాదం వల్లే. మీరు మాకు ఇచ్చింది కేవలం జీవితం కాదు, ఒక మంచి భవిష్యత్తు. 🙏
+    </p>
+  </section>
+
+  <!-- ===================== TIMELINE SECTION (compact) ===================== -->
+  <section class="timeline-section reveal" id="timeline">
+    <div class="section-head section-head-compact">
+      <span class="section-ornament">✦ ✦ ✦</span>
+      <h2 class="section-title">Through The Years</h2>
+      <p class="section-sub">23 years of love, struggle and togetherness</p>
+    </div>
+
+    <div class="timeline timeline-compact">
+      <div class="timeline-item">
+        <div class="timeline-dot">💍</div>
+        <div class="timeline-content">
+          <span class="timeline-year">2003</span>
+          <h3>A Sacred Beginning</h3>
+          <p>జూన్ 18 — అమ్మా నాన్న ఒక్కటయ్యారు.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot">🌾</div>
+        <div class="timeline-content">
+          <span class="timeline-year">The Journey</span>
+          <h3>Love, Work &amp; Family</h3>
+          <p>కష్టం, త్యాగం, పిల్లలు — ప్రేమతో కట్టిన ఇల్లు.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot">🌟</div>
+        <div class="timeline-content">
+          <span class="timeline-year">2026</span>
+          <h3>23 Years Together</h3>
+          <p>23 సంవత్సరాల ప్రేమ, బలం, త్యాగం. 💛</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 23 REASONS WE LOVE YOU ===================== -->
+  <section class="reasons reveal" id="reasons">
+    <div class="section-head">
+      <span class="section-ornament">✦ ✦ ✦</span>
+      <h2 class="section-title">23 Reasons We Love You</h2>
+      <p class="section-sub">Tap each card to reveal a reason 💛</p>
+    </div>
+
+    <div class="reasons-grid" id="reasonsGrid"></div>
+  </section>
+
+  <!-- ===================== SURPRISE MESSAGE SECTION ===================== -->
+  <section class="surprise reveal" id="surprise">
+    <div class="surprise-invite">
+      <div class="surprise-glow"></div>
+      <h2 class="section-title">A Message From Our Hearts</h2>
+      <p class="section-sub">Amma &amp; Nanna, press the button — our hearts want to speak to you</p>
+      <button class="btn-magic btn-surprise" id="surpriseBtn">Open Surprise Message 💖</button>
+    </div>
+  </section>
+
+  <!-- FULLSCREEN SURPRISE EXPERIENCE -->
+  <div class="surprise-stage" id="surpriseStage" aria-hidden="true">
+    <div class="surprise-stars" id="surpriseStars"></div>
+    <button class="surprise-skip" id="surpriseSkip" aria-label="Close">✕</button>
+
+    <!-- Slowly appearing photos. REPLACE these src with real family photos. -->
+    <div class="surprise-photos" id="surprisePhotos">
+      <img src="Fam.jpeg" alt="Family memory" />
+      <img src="Amma%20Nanna.jpeg" alt="Amma and Nanna" />
+      <img src="amma%20nanna%20kowshi.jpeg" alt="Amma Nanna with Kowshik" />
+      <img src="inti%20shankusthapana.jpeg" alt="Our home" />
+    </div>
+
+    <div class="surprise-message" id="surpriseMessage">
+      <p class="sm-line">అమ్మా నాన్నా…</p>
+      <p class="sm-line">మీ నీడలో మా బాల్యం పూసింది,</p>
+      <p class="sm-line">మీ ప్రేమలో మా జీవితం పెరిగింది.</p>
+      <p class="sm-line">మీ కష్టం మా కళ్లకు కనిపించకపోయినా,</p>
+      <p class="sm-line">మీ త్యాగం మా గుండెల్లో నిలిచిపోయింది.</p>
+      <p class="sm-line">మీరు నడిచిన మట్టి దారులే,</p>
+      <p class="sm-line">మాకు బంగారు భవిష్యత్తు అయ్యాయి.</p>
+      <p class="sm-line">మీరు దాచుకున్న కన్నీళ్లే,</p>
+      <p class="sm-line">మా నవ్వులుగా మారాయి.</p>
+      <p class="sm-line">మీ చేతుల్లో మా బాల్యం సురక్షితం,</p>
+      <p class="sm-line">మీ ఆశీర్వాదంలో మా జీవితం అందంగా మారింది.</p>
+      <p class="sm-line">అమ్మా నాన్నా…</p>
+      <p class="sm-line">మీరు మా కోసం చేసిన ప్రతి త్యాగం,</p>
+      <p class="sm-line">మా జీవితంలో దేవుడి ఆశీర్వాదం లాంటిది.</p>
+      <p class="sm-line sm-final">Happy 23rd Wedding Anniversary Amma &amp; Nanna ❤️</p>
+      <p class="sm-sign">— Abhinaya &amp; Krishna Kowshik</p>
+    </div>
+
+    <!-- Surprise music — WhatsApp voice/audio file in project folder -->
+    <audio id="surpriseAudio" preload="auto">
+      <source src="WhatsApp%20Audio%202026-06-17%20at%2012.09.55%20PM.mp4" type="audio/mp4" />
+    </audio>
+  </div>
+
+  <footer class="site-footer">
+    <p>💛 Made with love, for Amma &amp; Nanna · ప్రేమతో 💛</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
